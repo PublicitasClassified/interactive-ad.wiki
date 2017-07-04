@@ -1,0 +1,1 @@
+Hier lassen sich neue Instanzen des interaktiven Stelleninserats initialisieren und bestehende Produkte verwalten.
